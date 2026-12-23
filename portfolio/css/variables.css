@@ -1,0 +1,14 @@
+:root {
+  --bg-main: #dcdcdc;
+  --bg-nav: #c0c0c0;
+  --bg-nav-link: #bbb;
+  --bg-nav-hover: #999;
+  --bg-card: #888;
+  --bg-accordion: #b0b0b0;
+  --bg-accordion-content: #c8c8c8;
+  --bg-gray-block: #777;
+  --text-main: #222;
+  --text-nav: #333;
+  --text-white: #fff;
+  --font-main: 'Times New Roman', serif;
+}
